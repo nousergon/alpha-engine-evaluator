@@ -152,7 +152,7 @@ jobs:
   notify-main-failure:
     needs: [test, docker-image-tests]
     if: ${{ failure() && github.ref == 'refs/heads/main' }}
-    uses: nousergon/nousergon-lib/.github/workflows/notify-ci-failure.yml@52bb0d5435cb10d494b9a3dc6e570f2c760a778f
+    uses: nousergon/nousergon-lib/.github/workflows/notify-ci-failure.yml@6ba98ef933b8f5d70b538a0312f51ddbf050721c
     secrets: inherit
 
   # Rejects any dependency extra written with an underscore. pip <23.3 does not
